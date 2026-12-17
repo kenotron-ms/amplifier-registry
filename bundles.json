@@ -1883,7 +1883,7 @@
       "modules"
     ],
     "featured": false,
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "llmVerdict": "Authoritative on kernel internals. The litmus test for kernel vs module decisions is consistently applied. Excellent on hooks API and event system. Essential for module authors.",
     "stars": 27,
     "forks": 25,
